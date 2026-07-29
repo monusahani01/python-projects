@@ -18,3 +18,4 @@ elif op == "/":
           print("0 se divide nahi kar sakte.")
 else:
      print("Galat operator.")
+     
